@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi I am Rameshwari Badarkhe. An AI Enthusiast
+
 🎓 I'm a BTech student specializing in Artificial Intelligence & Data Science<br>💡 I enjoy solving real-world problems using Machine Learning, Python, and Full-Stack tech<br>🔍 Curious by nature, always learning something new<br>🤝 Open for collaborations, internships, and innovative ideas
 
 
