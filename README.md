@@ -1,1 +1,0 @@
-# Rameshwari-Kishor-Badarkhe
